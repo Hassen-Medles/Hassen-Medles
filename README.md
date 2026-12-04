@@ -1,16 +1,10 @@
 <!-- markdownlint-disable MD033 MD041 -->
-<table>
-  <tr>
-    <td width="160" align="center" valign="middle">
-      <img src="https://github.com/Hassen-Medles.png?size=180" width="132" height="132" style="border-radius:50%" alt="Hassen Medles">
-    </td>
-    <td valign="middle">
-      <h1>Hassen Medles</h1>
-      <p>Computer Science Engineering at CESI<br>Data Manager · Angoulême, France</p>
-      <p>Software · Data · Embedded Systems · Cybersecurity</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://github.com/Hassen-Medles.png?size=180" width="136" height="136" alt="Hassen Medles">
+  <h1>Hassen Medles</h1>
+  <p>Computer Science Engineering Student at CESI<br>Data Manager · Angoulême Hospital</p>
+  <p>Software · Data · Embedded Systems · Cybersecurity</p>
+</div>
 <!-- markdownlint-enable MD033 MD041 -->
 
 I work at Angoulême Hospital and study computer science engineering at CESI.
